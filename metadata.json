@@ -1,0 +1,6 @@
+{
+  "name": "FormPilot",
+  "description": "Autonomous AI browser agent for students — from eligible to application-ready with document intelligence, webcmd execution, and human approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
